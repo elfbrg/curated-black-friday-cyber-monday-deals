@@ -1,0 +1,75 @@
+name: Submit a deal
+description: Add a Black Friday or Cyber Monday deal to the curated list
+title: "[Deal] "
+labels: ["new deal"]
+body:
+  - type: input
+    id: name
+    attributes:
+      label: Product name
+    validations:
+      required: true
+  - type: input
+    id: url
+    attributes:
+      label: Deal or pricing page URL
+      placeholder: https://
+    validations:
+      required: true
+  - type: input
+    id: description
+    attributes:
+      label: One-line description
+      description: What the product does, in one sentence.
+    validations:
+      required: true
+  - type: dropdown
+    id: category
+    attributes:
+      label: Category
+      options:
+        - AI Assistants & Writing
+        - Video, Audio & Podcasting
+        - Photo, Image & Screenshot
+        - UI Kits, Icons & Design Assets
+        - Marketing, Social & Lead Gen
+        - SEO & AI Search Visibility
+        - Website Builders, No-Code & WordPress
+        - Productivity, Notes & Focus
+        - Business, Finance & Operations
+        - Developer Tools
+        - Boilerplates & Starter Kits
+        - Mac & Desktop Utilities
+        - Security & Privacy
+        - Lifestyle, Health & Travel
+        - Courses & Books
+        - Newsletters, Communities & Databases
+        - Free Stuff
+    validations:
+      required: true
+  - type: input
+    id: deal
+    attributes:
+      label: Discount
+      placeholder: 40% OFF annual plans
+    validations:
+      required: true
+  - type: input
+    id: code
+    attributes:
+      label: Coupon code
+      description: Leave blank if the discount is applied automatically.
+  - type: input
+    id: dates
+    attributes:
+      label: Start - End date
+      placeholder: Nov 24, 2026 - Dec 1, 2026
+    validations:
+      required: true
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Confirm
+      options:
+        - label: This is a real, public discount on my own product or one I represent.
+          required: true
