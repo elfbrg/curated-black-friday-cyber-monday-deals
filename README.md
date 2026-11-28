@@ -44,7 +44,7 @@ Curated by **[GoStudio.ai](https://www.gostudio.ai/?utm_source=github&utm_medium
 * 📩 [Newsletters, Communities & Databases](#-newsletters-communities--databases) (8) - Paid newsletters, communities, curated databases & lists
 * 🎁 [Free Stuff](#-free-stuff) (8) - Free credits, free plans, giveaways
 
-* 🙋 [Add your deal](#-add-your-deal) · 🔖 [Where to list your deals](#-where-to-list-black-friday--cyber-monday-deals) · 📣 [Promote your deal](#-promote-your-deal)
+* 🙋 [Add your deal](#-add-your-deal) · 🔖 [Free places to submit your deal](#-free-places-to-submit-your-deal) · 📣 [Promote your deal](#-promote-your-deal)
 
 ⭐ **Star this repo** if it saved you money, so more people find it.
 
@@ -1024,73 +1024,26 @@ Once listed, add the badge to your site:
 
 ---
 
-# 🔖 Where to list Black Friday & Cyber Monday deals
+# 🔖 Free places to submit your deal
 
-Directories GoStudio used for its own deal this year. ✅ means the listing is live.
+**79 free places** to list a Black Friday or Cyber Monday deal. Paid-only places are left out. Full list with what each one needs: **[FREE-DEAL-DIRECTORIES.md](FREE-DEAL-DIRECTORIES.md)**
 
-- ✅ [AI Tools Bakery](https://aitoolsbakery.com/?p=18793) · Free (sponsored spots from $49)
-- ✅ [blackfriday.tools](https://blackfriday.tools/submit) · Free
-- ✅ [CiteWing](https://citewing.com/black-friday-deals) · Paid: pay to claim a rank
-- ✅ [Dev Black Friday](https://devblackfriday.com/submit/) · Free with badge or link back
-- ✅ [dqhieu Black Friday Deals](https://github.com/dqhieu/black-friday-deals) · Free
-- ✅ [ExtensionLaunch](https://extensionlaunch.com) · Free, 2 free spots a day (paid from $9)
-- ✅ [Index by Dodo Payments](https://index.dodopayments.com/deals/submit) · Price not shown
-- ✅ [Plerdy](https://www.plerdy.com/blog/black-friday/) · Not stated
-- ✅ [Tulvo](https://www.tulvo.io/blog/black-friday-saas-deals/submit) · Free
-- 📨 [AI Black Friday & Cyber Monday Deals (Anil-matcha)](https://github.com/Anil-matcha/ai-black-friday-cyber-monday-deals/issues/new?template=submit-deal.yml) · Free
-- 📨 [AI Tools Directory (Black Friday form)](https://aitoolsblackfriday.paperform.co/) · Free
-- 📨 [Altimateguide](https://altimateguide.com/deals/submit) · Free (priority review $14.99)
-- 📨 [Atom11](https://www.atom11.co/blog/black-friday-saas-deals) · Free, asks for a backlink
-- 📨 [BF Deals for Devs and Designers](https://blackfridaydeals.dev/submit-resource) · Free (Spotlight $249.99 is optional)
-- 📨 [Black Friday AI Tools](https://blackfridayai.tools/submit) · Free (per your report)
-- 📨 [Black Friday Deals (mRs-)](https://blackfriday.mariuslandwehr.com/submit/) · Free
-- 📨 [Black Friday Vault](https://blackfridayvault.com/launch/) · Free (featured spots paid)
-- 📨 [blackfriday2026.io](https://blackfriday2026.io/deals/submit/) · Free
-- 📨 [BookWellNow](https://bookwellnow.com/submit-your-deal/) · Free
-- 📨 [Clearout](https://forms.gle/MJD7EEPPvt1wgqQJ6) · Not stated
-- 📨 [ContentStudio](https://docs.google.com/forms/d/e/1FAIpQLScCGpyxL9bphn0QqrEqWLNR7MdUfNm_zXxnNDo8RrvbixnuNw/viewform) · Not stated
-- 📨 [Creator Black Friday](https://airtable.com/appBm2rfgJ4q6CgSZ/shrUnrvak1VKp9wNY) · Not stated
-- 📨 [Deal Hunt](https://dealhunt.cc/submit-deal) · Free (Regular tier; Featured $19, Pro $69)
-- 📨 [DealMirror](https://dealmirror.com/product-deal-request/) · Revenue share
-- 📨 [DidYouSEO](https://didyouseo.com/blog/black-friday-saas-deals) · Free
-- 📨 [Draftss](https://draftss.com/black-friday-saas-deals-2026/submit) · Free (per your report)
-- 📨 [Elephas](https://tally.so/r/GxxeYe) · Free
-- 📨 [Email Vendor Selection](https://www.emailvendorselection.com/forms/BF2026/) · Not stated
-- 📨 [Fat Frog Media](https://ffmbf.paperform.co) · Free (per your report)
-- 📨 [FounderPass](https://forms.gle/pDehyFYNtGXYYc2t7) · Price not shown
-- 📨 [Gyde](https://forms.gle/Xxz3ibC7aNvhCJrR6) · Price not shown
-- 📨 [Hacker News (Show HN)](https://news.ycombinator.com/show) · Free
-- 📨 [Indie Goodies](https://github.com/onmyway133/blackfriday/blob/main/CONTRIBUTING.md) · Free
-- 📨 [Indie Hackers Black Friday thread](https://www.indiehackers.com/post/black-friday-deals-from-indie-hackers-add-your-own-deal-in-the-comments-9aab0e71af) · Free, post a comment
-- 📨 [IndieSaaSDeals](https://indiesaasdeals.com/submit) · Free
-- 📨 [letsbecrazy](https://letsbecrazy.de/en/best-black-friday-saas-deals/) · Free, asks for a link back
-- 📨 [LinkedFusion](https://www.linkedfusion.io/blogs/black-friday-saas-deals/) · Free
-- 📨 [Maarket](https://maarket.ai/fair) · Free stall (Spotlight $49)
-- 📨 [Nikhil's list (twf-nikhila)](https://fill.formnx.com/f/63pk80) · Free
-- 📨 [Outdoo AI](https://www.outdoo.ai/blog/best-black-friday-saas-deals-2026) · Free, asks for something in return
-- 📨 [Pimjo](https://forms.gle/UFG576VMFPeBGzM3A) · Free (sponsored spots are paid)
-- 📨 [Rare Big Deal](https://github.com/danmindru/rare-big-deal) · Free
-- 📨 [RocketHub](https://www.rockethub.com/rockethub-deal-partner-application) · Terms not shown
-- 📨 [SaaS AI Tools](https://saasaitools.com/blackfriday/submit/) · Free (featured $47)
-- 📨 [SaaS Black Friday (saasblackfriday.online)](https://saasblackfriday.online/submit-a-deal/) · Free (featured spot is paid)
-- 📨 [SaaS Friday (saasfriday.co)](https://saasfriday.co/submit) · Free
-- 📨 [SaaSPirate](https://saaspirate.com/blackfriday-submit/) · Free (featured spots are paid), per your report
-- 📨 [SellMicroSaaS](https://sellmicrosaas.com/submit-black-friday-deal/) · Free
-- 📨 [SendX](https://www.sendx.io/blog/black-friday-saas-deals) · Free, asks for a backlink
-- 📨 [Sequenzy](https://www.emailvendorselection.com/forms/BF2026/sequenzy/) · Free, asks for a backlink
-- 📨 [SERP Forge](https://serpforge.io/submit-bfcm-deals/) · Free
-- 📨 [SmartReach](https://smartreach.io/blog/black-friday-deal-software-saas-tools/) · Not stated (free or link swap)
-- 📨 [Superframeworks](https://tally.so/r/OD1V5A) · Not stated
-- 📨 [Techiefied](https://techiefied.com/black-friday-and-cyber-monday-deals/#deal-submit) · Free, asks for a backlink
-- 📨 [Termageddon](https://termageddon.com/black-friday-submit-your-deal/) · Not stated
-- 📨 [The WP Weekly](https://thewpweekly.com/submit-black-friday-deals/) · Free (sponsored slot $500)
-- 📨 [TimeCamp](https://forms.gle/CXBw61q8w9ysQUu59) · Not stated
-- 📨 [Timetics AI](https://timetics.ai/ai-black-friday-deals/) · Free
-- 📨 [TrueRanker](https://trueranker.com/blog/best-black-friday-saas-deals-2026/) · Free, needs a link back
-- 📨 [UIdeck](https://forms.gle/qWcks4o1QR6M8XxZ9) · Free, or link swap
-- 📨 [Uneed (Black Friday deals)](https://www.uneed.best/black-friday-deals/submit) · Free for products on Uneed
-- 📨 [Verified Black Friday (thoughtcook)](https://github.com/thoughtcook/verified-black-friday) · Free
-- 📨 [zPlatform AI Black Friday hub](https://zplatform.ai/black-friday/submit/) · Free (featured spots are paid)
+A few to start with:
+
+- [zPlatform AI Black Friday hub](https://zplatform.ai/black-friday/submit/) · AI tools · ⚠️ Featured spots are paid
+- [blackfriday.tools](https://blackfriday.tools/submit) · Any software · ⚠️ Sign-in required
+- [blackfriday2026.io](https://blackfriday2026.io/deals/submit/) · AI tools, hosting, marketing software
+- [Tulvo](https://www.tulvo.io/blog/black-friday-saas-deals/submit) · SaaS
+- [SaaS Black Friday](https://saasblackfriday.online/submit-a-deal/) · SaaS and AI tools · ⚠️ Featured spot is paid
+- [AI Tools Bakery](https://aitoolsbakery.com/?p=18793) · AI tools · ⚠️ Sponsored spots from $49
+- [IndieSaaSDeals](https://indiesaasdeals.com/submit) · Indie SaaS
+- [Deal Hunt](https://dealhunt.cc/submit-deal) · Any software · ⚠️ Featured $19 and Pro $69 are paid
+- [SaaS AI Tools](https://saasaitools.com/blackfriday/submit/) · AI tools, SaaS · ⚠️ Featured spot $47
+- [Timetics AI deals](https://timetics.ai/ai-black-friday-deals/) · AI tools
+- [Black Friday Vault](https://blackfridayvault.com/launch/) · Any software · ⚠️ Featured spots are paid
+- [BookWellNow](https://bookwellnow.com/submit-your-deal/) · Any software
+
+➡️ **[See all 79 free places](FREE-DEAL-DIRECTORIES.md)**
 
 ---
 
