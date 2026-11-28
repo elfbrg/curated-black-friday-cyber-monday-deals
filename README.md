@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://deals.gostudio.ai"><img src="https://r1.gostudio.ai/public/final_Logo.svg" width="96" height="96" alt="GoStudio.ai"></a>
+<a href="https://deals.gostudio.ai"><img src="assets/brand/gostudio-logo.jpg" width="320" alt="GoStudio.ai"></a>
 
 # Curated Black Friday & Cyber Monday Deals 2026
 
