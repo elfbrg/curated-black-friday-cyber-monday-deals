@@ -19,7 +19,7 @@ Want the deals themselves? Browse them in the [README](README.md) or on [deals.g
 
 ## 🌐 Deal directories and websites
 
-- **[zPlatform AI Black Friday hub](https://zplatform.ai/black-friday/submit/)** ✅ · _AI tools_<br>Form on the page. Live in 1 to 3 business days.<br>⚠️ Featured spots are paid.
+- **[zPlatform AI Black Friday hub](https://zplatform.ai/submit-black-friday-ai-tool/)** ✅ · _AI tools_<br>Form on the page. Live in 1 to 3 business days.<br>⚠️ Featured spots are paid.
 - **[blackfriday.tools](https://blackfriday.tools/submit)** ✅ · _Any software_<br>Paste your product URL, the site drafts the listing, then add code and dates. Checked by a person.<br>⚠️ Sign-in required.
 - **[blackfriday2026.io](https://blackfriday2026.io/deals/submit/)** ✅ · _AI tools, hosting, marketing software_<br>Form.
 - **[Tulvo](https://www.tulvo.io/blog/black-friday-saas-deals/submit)** ✅ · _SaaS_<br>Form with 8 fields: logo PNG of 256 px or more (no SVG), headline up to 70 characters, offer page (not the homepage), how buyers redeem, dates, work email.
