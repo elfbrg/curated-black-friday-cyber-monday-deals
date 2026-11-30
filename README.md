@@ -856,6 +856,7 @@ _Pentesting, threat monitoring, encrypted email & files, privacy tools_
 - **[OSINTverse](https://osintverse.com/pricing?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **10% OFF** any credit top-up · code `BLACKFRIDAY10` · 🗓 🟢 Nov 27, 2026 - Nov 30, 2026<br>OSINT investigation platform for security teams: search emails, usernames, domains, IPs and more across 17 sources, with cases, a team graph, an API and an MCP server
 - **[Leave Me Alone](https://leavemealone.com/pricing/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **Unlimited plan $59/year** (normally $30/month) · same price when you renew · auto-applied, no code · 🗓 🟢 Nov 16, 2026 - Dec 8, 2026<br>Unsubscribe from unwanted emails in one click, block senders and bundle newsletters into a digest, across Gmail, Outlook, iCloud and more
 - **[Paperweight](https://www.paperweight.email/pricing?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026#black-friday)**: ♾️ **Lifetime Pro $149** one-time, a Black Friday exclusive (regular Pro is $60/year) · $139 with crypto · no code needed · 🗓 🟢 Nov 16, 2026 - Dec 1, 2026<br>Open-source, local-first desktop privacy app that maps your digital footprint from your inbox and helps clean up forgotten accounts
+- **[HOL Guard](https://hol.org/guard)**: **30% OFF** · code `PROTECT-YOUR-AGENT` · 🗓 See deal page<br>Firewall for any AI agent that checks agent tool calls before they run and blocks risky actions
 
 <sub>[↑ Back to contents](#-contents)</sub>
 
