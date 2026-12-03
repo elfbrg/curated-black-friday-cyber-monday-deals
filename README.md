@@ -6,7 +6,7 @@
 
 Hand-checked Black Friday, Cyber Monday & holiday deals on SaaS, AI tools, Mac apps, developer tools, design assets and courses
 
-<!-- stats:start -->🔥 <b>801 deals listed</b> · Updated Dec 3, 2026<!-- stats:end -->
+<!-- stats:start -->🔥 <b>802 deals listed</b> · Updated Dec 3, 2026<!-- stats:end -->
 
 🔎 **[Browse & filter every deal on deals.gostudio.ai](https://deals.gostudio.ai/black-friday-deals)** · ✍️ **[Submit your deal](https://deals.gostudio.ai/submit)**
 
@@ -38,7 +38,7 @@ Curated by **[GoStudio.ai](https://www.gostudio.ai/?utm_source=github&utm_medium
 * 🧑‍💻 [Developer Tools](#%E2%80%8D-developer-tools) (83) - Git, databases, APIs, debugging, testing, deploys, servers, monitoring
 * 🧱 [Boilerplates & Starter Kits](#-boilerplates--starter-kits) (20) - Code templates & components to ship a SaaS or app faster
 * 💻 [Mac & Desktop Utilities](#-mac--desktop-utilities) (114) - Clipboard, window & Dock managers, launchers, menu bar, disk & file tools
-* 🔐 [Security & Privacy](#-security--privacy) (32) - Pentesting, threat monitoring, encrypted email & files, privacy tools
+* 🔐 [Security & Privacy](#-security--privacy) (33) - Pentesting, threat monitoring, encrypted email & files, privacy tools
 * 📱 [Lifestyle, Health & Travel](#-lifestyle-health--travel) (40) - Fitness, nutrition, travel, home & personal apps
 * 📚 [Courses & Books](#-courses--books) (42) - Courses, books, certifications & guides
 * 📩 [Newsletters, Communities & Databases](#-newsletters-communities--databases) (8) - Paid newsletters, communities, curated databases & lists
@@ -855,7 +855,7 @@ _Pentesting, threat monitoring, encrypted email & files, privacy tools_
 - **[Kernel Pack](https://www.exploitpack.com/products/kernel-pack?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: ♾️ **20% OFF** lifetime licence (€1,200 → €960) · code `LIFETIME` · 🗓 ~~Nov 19, 2026 - Nov 30, 2026~~<br>Kernel exploitation toolkit for red teams with 100+ local privilege escalation exploits
 - **[OSINTverse](https://osintverse.com/pricing?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **10% OFF** any credit top-up · code `BLACKFRIDAY10` · 🗓 ~~Nov 27, 2026 - Nov 30, 2026~~<br>OSINT investigation platform for security teams: search emails, usernames, domains, IPs and more across 17 sources, with cases, a team graph, an API and an MCP server
 - **[Leave Me Alone](https://leavemealone.com/pricing/?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **Unlimited plan $59/year** (normally $30/month) · same price when you renew · auto-applied, no code · 🗓 🟢 Nov 16, 2026 - Dec 8, 2026<br>Unsubscribe from unwanted emails in one click, block senders and bundle newsletters into a digest, across Gmail, Outlook, iCloud and more
-- **[HOL Guard](https://hol.org/guard)**: **30% OFF** · code `PROTECT-YOUR-AGENT` · 🗓 See deal page<br>Firewall for any AI agent that checks agent tool calls before they run and blocks risky actions
+- **[HOL Guard](https://hol.org/guard?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026)**: **30% OFF** · code `PROTECT-YOUR-AGENT` · 🗓 🟢 See deal page<br>Firewall for any AI agent that checks agent tool calls before they run and blocks risky actions
 - **[Paperweight](https://www.paperweight.email/pricing?utm_source=gostudio-curated-deals&utm_medium=github&utm_campaign=bfcm2026#black-friday)**: ♾️ **Lifetime Pro $149** one-time, a Black Friday exclusive (regular Pro is $60/year) · $139 with crypto · no code needed · 🗓 ~~Nov 16, 2026 - Dec 1, 2026~~<br>Open-source, local-first desktop privacy app that maps your digital footprint from your inbox and helps clean up forgotten accounts
 
 
